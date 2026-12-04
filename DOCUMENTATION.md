@@ -1,7 +1,7 @@
 LPrint Documentation
 ====================
 
-LPrint v1.4.1 - December 4, 2026
+LPrint v1.4.1
 Copyright 2019-2026 by Michael R Sweet
 
 LPrint is licensed under the Apache License Version 2.0.  See the files
