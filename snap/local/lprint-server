@@ -15,7 +15,6 @@
 # - listen-hostname: Listen hostname ("*" for all addresses)
 # - log-file: Log filename ("-" for stderr, "syslog" for system log)
 # - log-level: Log level (fatal, error, warn, info, debug)
-# - server-hostname: Host name to use
 # - server-options: Comma-separated list of server options (none, dnssd-host,
 #   no-multi-queue, raw-socket, usb-printer, no-web-interface, web-log,
 #   web-network, web-remote, web-security, no-tls)
@@ -25,7 +24,7 @@
 #
 
 options=""
-for option in admin-group auth-service listen-hostname log-file log-level server-options server-hostname server-port spool-directory system-name; do
+for option in admin-group auth-service listen-hostname log-file log-level server-options server-port spool-directory system-name; do
     value="$(snapctl get $option)"
     if test "x$value" != x; then
         options="$options $option='$value'"

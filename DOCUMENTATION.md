@@ -1,7 +1,7 @@
 LPrint Documentation
 ====================
 
-LPrint v1.5.0 - Month DD, YYYY
+LPrint v1.4.1 - December 4, 2026
 Copyright 2019-2026 by Michael R Sweet
 
 LPrint is licensed under the Apache License Version 2.0.  See the files
@@ -279,7 +279,6 @@ control the server operation:
 - "-o log-file=syslog": Specifies that log entries are sent to the system log.
 - "-o log-level=LEVEL": Specifies the log level - "debug", "info", "warn",
   "error", or "fatal".
-- "-o server-hostname=HOSTNAME": Sets the network hostname to advertise.
 - "-o server-options=OPTION[,...,OPTION]": Sets server options:
   - 'none': No options
   - 'dnssd-host': Use the hostname in printer DNS-SD names

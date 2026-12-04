@@ -481,7 +481,6 @@ system_cb(
 {
   pappl_system_t	*system;	// System object
   const char		*val,		// Current option value
-			*hostname,	// Hostname, if any
 			*listenhost,	// Listen hostname, if any
 			*logfile,	// Log file, if any
 			*spooldir,	// Spool directory, if any
@@ -555,7 +554,6 @@ system_cb(
     }
   }
 
-  hostname    = cupsGetOption("server-hostname", (cups_len_t)num_options, options);
   listenhost  = cupsGetOption("listen-hostname", (cups_len_t)num_options, options);
   logfile     = cupsGetOption("log-file", (cups_len_t)num_options, options);
   spooldir    = cupsGetOption("spool-directory", (cups_len_t)num_options, options);
@@ -661,9 +659,6 @@ system_cb(
     // Listen for TCP/IP connections...
     papplSystemAddListeners(system, listenhost);
   }
-
-  if (hostname)
-    papplSystemSetHostName(system, hostname);
 
   if ((val = cupsGetOption("admin-group", (cups_len_t)num_options, options)) != NULL)
     papplSystemSetAdminGroup(system, val);
